@@ -27,9 +27,9 @@ Using the classic Titanic dataset, this project trains a Random Forest classifie
 
 | Metric | Score |
 |--------|-------|
-| Accuracy | ~81% |
-| Precision | ~80% |
-| Recall | ~79% |
+| Accuracy | ~73% |
+| Precision | ~72% |
+| Recall | ~73% |
 
 ## How to Run
 
